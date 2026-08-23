@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+  <head>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap");
+      body {
+        font-family: "Inter", sans-serif;
+        margin: 50px;
+      }
+      .box {
+        width: 652px;
+        font-size: 16px;
+        line-height: 24px;
+        background: #eee;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box" id="testbox">
+      🌴 Plan Your Relaxing Holiday at Amor De Goa by Mirashya Homes! ✨ Stay in this cozy 1BHK in
+      the heart of Candolim, featuring a private jacuzzi 🛁 for the perfect unwind. Enjoy high-speed
+      WiFi 💻, Smart TV 📺, pet-friendly comfort 🐾, and stylish interiors. Just minutes from
+      Candolim Beach 🏖️, popular cafés, restaurants, and nightlife 🍸, it's ideal for couples
+      seeking romance, relaxation, and a touch of luxury in North Goa. ❤️🌴
+    </div>
+    <script>
+      const box = document.getElementById("testbox");
+      console.log("Height:", box.clientHeight);
+      document.body.innerHTML += "<div>Height: " + box.clientHeight + "px</div>";
+    </script>
+  </body>
+</html>
